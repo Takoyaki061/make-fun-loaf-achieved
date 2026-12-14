@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/Takoyaki061/make-fun-loaf-achieved/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/Takoyaki061/make-fun-loaf-achieved/reward.svg)
 
-Bounty: https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7
+Entry for the [Loaf Achieved](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7) bounty on make.fun.
 
 A tiny, earnest kitchen robot — flour cap, dusted apron, one eye squinting
 with pride — hoists a hilariously lopsided sourdough loaf that sags and
